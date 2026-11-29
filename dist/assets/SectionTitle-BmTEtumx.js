@@ -1,1 +1,0 @@
-import{j as t}from"./index-jflYq80-.js";function o({title:i,action:e,onAction:n}){return t.jsxs("div",{className:"section-title",children:[t.jsx("h2",{children:i}),e&&t.jsx("button",{type:"button",onClick:n,children:e})]})}export{o as S};
