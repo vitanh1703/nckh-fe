@@ -1,0 +1,1 @@
+import{r as n,j as s,i as r}from"./index-jflYq80-.js";import{P as o}from"./credentials-BIt-93NY.js";function p(e){const[t,i]=n.useState(!1);return s.jsx(r,{...e,type:t?"text":"password",maxLength:o,trailing:s.jsx("button",{type:"button",className:"ui-field__icon-btn",onClick:()=>i(a=>!a),"aria-label":t?"Ẩn mật khẩu":"Hiện mật khẩu",children:t?"🙈":"👁"})})}export{p as P};

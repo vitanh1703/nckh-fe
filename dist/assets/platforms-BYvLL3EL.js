@@ -1,0 +1,1 @@
+import{r as e,a as o}from"./index-jflYq80-.js";const l=["Tiki","Lazada"];function n(){const[r,s]=e.useState(l);return e.useEffect(()=>{let t=!1;return o.getPlatforms().then(a=>{!t&&a.length>0&&s(a.map(f=>f.platform))}).catch(()=>{}),()=>{t=!0}},[]),r}export{n as u};

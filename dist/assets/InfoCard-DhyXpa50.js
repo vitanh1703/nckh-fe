@@ -1,0 +1,1 @@
+import{j as r}from"./index-jflYq80-.js";function e({icon:i,title:n,text:s}){return r.jsxs("article",{className:"info-card",children:[r.jsx("i",{children:i}),r.jsx("b",{children:n}),s&&r.jsx("p",{children:s})]})}export{e as I};
